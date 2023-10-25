@@ -1,4 +1,5 @@
-# <html xmlns:o="urn:schemas-microsoft-com:office:office"
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
 
@@ -47,8 +48,6 @@ td
 	mso-rotate:0;}
 .xl65
 	{white-space:normal;}
-.xl66
-	{text-align:center;}
 -->
 </style>
 </head>
@@ -57,9 +56,8 @@ td
 
 
 
-Identifying   clients objective
---
 Sl.No | Objectives
+-- | --
 1 | Automatic machine
 2 | Machine should hold different   size of drill bits
 
