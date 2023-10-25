@@ -297,13 +297,6 @@ td
 
 
 
-Basic   survey and requirements
---
-Sl.No | Observation from survey | Requirements
-1 | Weight of the machine | Lightweighted
-2 | Dispensing | One drill at a time
-3 | Cost | Machine should be built within   the budget
-4 | Material used | Material used should be light   weighted and eco-friendly
 
 
 
