@@ -1,0 +1,1 @@
+Design a automatic drill bit dispenser, which is portable and user friendly. The machine should dispense one drill bit at a time and should have the capacity to hold different size of drill bits. The machine must have dimensions of less than 2 cubic feet. The machine should be built in Rs.3000 budget and within 60 days.
