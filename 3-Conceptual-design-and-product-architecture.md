@@ -10,6 +10,14 @@
 ![Screenshot 2023-10-29 231656](https://github.com/CEER-A-DIV-ODD-2023/CEER_A3/assets/146185715/7d05982f-39b6-4dca-9b1c-4152af55a379)
 
 ## Concept selection
+Design 1 
+
+
+![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A3/assets/146186311/0f432119-2a7b-4d4c-98b4-357e8c3008fb)
+
+
+
+
 Design 2
 
 
