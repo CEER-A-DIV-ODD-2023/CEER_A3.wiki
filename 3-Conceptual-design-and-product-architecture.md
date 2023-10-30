@@ -7,7 +7,6 @@
 ![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A3/assets/146186311/f4fb0601-32e5-4df9-8e28-5b1148d5ab13)
 
 ## Morphological chart
-![Screenshot 2023-10-29 231656](https://github.com/CEER-A-DIV-ODD-2023/CEER_A3/assets/146185715/7d05982f-39b6-4dca-9b1c-4152af55a379)
 
 ## Concept selection
 Design 1 (ARPEETA)
