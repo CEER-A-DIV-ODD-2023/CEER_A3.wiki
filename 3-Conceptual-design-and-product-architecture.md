@@ -9,10 +9,10 @@
 ## Morphological chart
 
 ## Concept selection
-Design 1 (ARPEETA)
+Design 1 SARTHAK
 
 
-![WhatsApp Image 2023-10-30 at 10 36 31_2e583d8d](https://github.com/CEER-A-DIV-ODD-2023/CEER_A3/assets/146185715/f5da50b8-7475-4331-b267-9beafc871444)
+
 
 
 
@@ -21,12 +21,20 @@ Design 1 (ARPEETA)
 Design 2 (ADARSH)
 
 
-![WhatsApp Image 2023-10-24 at 10 19 36_d3b59f00](https://github.com/CEER-A-DIV-ODD-2023/CEER_A3/assets/146185715/1ac1b65d-94ed-41aa-bd47-677386df4dc9)
+![WhatsApp Image 2023-11-03 at 19 40 10_be9d565c](https://github.com/CEER-A-DIV-ODD-2023/CEER_A3/assets/146185715/1e382606-66b1-4fa8-8593-8266a52138df)
 
-Design 4 (SAIESH)
+
+
+Design 3 (SAIESH)
 
 
 ![WhatsApp Image 2023-10-29 at 19 55 53_4c169bb8](https://github.com/CEER-A-DIV-ODD-2023/CEER_A3/assets/146185715/dc8d1502-4310-43ce-9440-ae7bfde0213e)
+
+
+Design 4 (ARPEETA)
+
+![WhatsApp Image 2023-11-03 at 19 40 10_854e41ef](https://github.com/CEER-A-DIV-ODD-2023/CEER_A3/assets/146185715/8e360e83-5a86-455b-bc56-1d7503d32f9e)
+
 
 
 # ENGINNERING DESIGN 3
