@@ -274,16 +274,139 @@ td
 
 
 
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/saies/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/saies/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:0in;
+	mso-footer-margin:0in;
+	mso-page-orientation:landscape;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Arial;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{color:black;
+	border:.5pt solid black;}
+.xl64
+	{color:#4285F4;
+	font-size:12.0pt;
+	font-weight:700;
+	font-family:Calibri;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	text-align:center;
+	border:.5pt solid black;
+	background:#FFF2CC;
+	mso-pattern:#FFF2CC none;}
+.xl65
+	{color:#4285F4;
+	font-weight:700;
+	text-align:center;
+	border:.5pt solid black;
+	background:#FFF2CC;
+	mso-pattern:#FFF2CC none;}
+.xl66
+	{color:#4285F4;
+	font-size:12.0pt;
+	font-weight:700;
+	font-family:Calibri;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	text-align:center;
+	border:.5pt solid black;
+	background:#FFF2CC;
+	mso-pattern:#FFF2CC none;}
+.xl67
+	{font-size:12.0pt;
+	font-weight:700;
+	font-family:Calibri;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	text-align:center;
+	border:.5pt solid black;
+	background:#FFF2CC;
+	mso-pattern:#FFF2CC none;}
+.xl68
+	{color:black;
+	border:.5pt solid black;
+	background:#B6D7A8;
+	mso-pattern:#B6D7A8 none;}
+.xl69
+	{color:black;
+	border:.5pt solid black;
+	background:#EAD1DC;
+	mso-pattern:#EAD1DC none;}
+.xl70
+	{color:black;
+	font-weight:700;
+	border:.5pt solid black;
+	background:#EAD1DC;
+	mso-pattern:#EAD1DC none;}
+-->
+
+</head>
+
+<body link="#1155CC" vlink="#1155CC">
+
+
+
 Design   Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4
 -- | -- | -- | -- | -- | --
-Safety | 9 | ++ | + |   | Datum
-Ease of use | 6 | O | O |   | Datum
-Portability | 5 | + | ++ |   | Datum
-Use of   standard parts | 8 | + | + |   | Datum
-Cost | 3 | O | -- |   | Datum
-Score(+) |  |   |   |   |  
-Score (-) | |   |   |   |  
+Safety | 9 |   | + | DATUM | ++
+Ease of use | 6 |   | O | DATUM | O
+Portability | 5 |   | - | DATUM | -
+Use of   standard parts | 8 |   | + | DATUM | +
+Cost | 3 |   | -- | DATUM | O
+Score(+) |   |   |   |   |  
+Score (-) |   |   |   |   |  
 Total | 31 |   |   |   |  
+
+
+
+</body>
+
+</html>
+
 
 
 
