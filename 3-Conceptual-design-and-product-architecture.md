@@ -592,3 +592,8 @@ data |   |  
 </body>
 
 </html>
+
+## JUSTIFICATION FOR THE SCORE GIVEN
+![Screenshot 2023-11-03 213223](https://github.com/CEER-A-DIV-ODD-2023/CEER_A3/assets/146185715/cfd846b3-d86c-45b0-8cb2-b0f405055709)
+
+
