@@ -12,7 +12,8 @@
 Design 1 (ARPEETA)
 
 
-![image](https://github.com/CEER-A-DIV-ODD-2023/CEER_A3/assets/146186311/0f432119-2a7b-4d4c-98b4-357e8c3008fb)
+![WhatsApp Image 2023-10-30 at 10 36 31_2e583d8d](https://github.com/CEER-A-DIV-ODD-2023/CEER_A3/assets/146185715/f5da50b8-7475-4331-b267-9beafc871444)
+
 
 
 
