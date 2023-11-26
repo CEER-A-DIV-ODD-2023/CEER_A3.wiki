@@ -572,13 +572,24 @@ td
 
 </head>
 
-<body link="#0563C1" vlink="#954F72">
+<body link="#0563C1" vlink="#954F72"
 
 ..
 
+use   interface | drill bit storage | Storage unit
+-- | -- | --
+spatial |   |  
+data | yes |  
+material |   |  
+drill bit   storage | user interface | Storage unit
+spatial | yes |  
+data | yes |  
+material |   |  
+dispensing   mechanism | user interface | Storage unit
+spatial | yes |  
+data |   |  
 
 
-..
 </body>
 
 </html>
