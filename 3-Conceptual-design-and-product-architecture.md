@@ -29,7 +29,7 @@ Design 2 (ADARSH)
 Design 3 (SAIESH)
 
 
-![WhatsApp Image 2023-10-29 at 19 55 53_4c169bb8](https://github.com/CEER-A-DIV-ODD-2023/CEER_A3/assets/146185715/dc8d1502-4310-43ce-9440-ae7bfde0213e)
+![WhatsApp Image 2023-11-26 at 14 42 30_0786830a](https://github.com/CEER-A-DIV-ODD-2023/CEER_A3/assets/146185715/b997a8bf-6521-43da-b5db-7b12248906e3)
 
 
 Design 4 (ARPEETA)
