@@ -14,7 +14,7 @@ Design 1 SARTHAK
 
 
 
-
+![SARTHAK](https://github.com/CEER-A-DIV-ODD-2023/CEER_A3/assets/146185715/588b3ae2-935a-4c4b-94ab-72b2f5b76c09)
 
 
 
