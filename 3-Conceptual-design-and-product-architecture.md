@@ -10,7 +10,8 @@
 ![Screenshot 2023-11-05 194346](https://github.com/CEER-A-DIV-ODD-2023/CEER_A3/assets/146185715/8c29e804-c11c-40c2-807a-caf725fe6162)
 
 ## Concept selection ✨️
-Design 1 SARTHAK
+Design 1 SARTHAK PATIL 
+Roll no - 134
 
 
 
@@ -19,21 +20,24 @@ Design 1 SARTHAK
 
 
 
-Design 2 (ADARSH)
+Design 2 ADARSH NAGANNAVAR 
+Roll no - 118
 
 
 ![WhatsApp Image 2023-11-03 at 19 40 10_be9d565c](https://github.com/CEER-A-DIV-ODD-2023/CEER_A3/assets/146185715/1e382606-66b1-4fa8-8593-8266a52138df)
 
 
 
-Design 3 (SAIESH)
+Design 3 SAIESH DHARWADKAR 
+Roll no - 117
 
 
 ![WhatsApp Image 2023-11-26 at 14 42 30_c192080f](https://github.com/CEER-A-DIV-ODD-2023/CEER_A3/assets/146185715/c99e4017-8aa6-448f-acb5-2edd8a7a5655)
 
 
 
-Design 4 (ARPEETA)
+Design 4 ARPEETA KADOLKAR 
+Roll no - 103
 
 ![WhatsApp Image 2023-11-03 at 19 40 10_854e41ef](https://github.com/CEER-A-DIV-ODD-2023/CEER_A3/assets/146185715/8e360e83-5a86-455b-bc56-1d7503d32f9e)
 
