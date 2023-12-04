@@ -394,14 +394,14 @@ td
 
 Design   Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4
 -- | -- | -- | -- | -- | --
-Safety | 9 |   | + | DATUM | ++
-Ease of use | 6 |   | O | DATUM | O
-Portability | 5 |   | - | DATUM | -
-Use of   standard parts | 8 |   | + | DATUM | +
-Cost | 3 |   | -- | DATUM | O
-Score(+) |   |   |   |   |  
-Score (-) |   |   |   |   |  
-Total | 31 |   |   |   |  
+Safety | 9 | +  | ++ | DATUM | ++
+Ease of use | 6 | +  | 0 | DATUM | 0
+Portability | 5 |  0 | 0 | DATUM | -
+Use of   standard parts | 8 |  + | + | DATUM | +
+Cost | 3 |  0 | - | DATUM | 0
+Score(+) |   | 23 | 26  | - |  26
+Score (-) |   | 3  |  3 | - |  5
+Total | 31 | 20  |  23 |  0 |  21
 
 
 
