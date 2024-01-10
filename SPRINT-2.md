@@ -4,3 +4,6 @@
 
 # Physical implementation
 ![6](https://github.com/CEER-A-DIV-ODD-2023/CEER_A3/assets/146185715/cd1e3596-bfb9-440e-9e41-92f74c7c3292)
+
+![2v2 1](https://github.com/CEER-A-DIV-ODD-2023/CEER_A3/assets/146185715/2e059355-90b2-4c5d-b444-5e49800e7e7e)
+
